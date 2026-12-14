@@ -1,0 +1,167 @@
+
+<style>
+.yk-cards {
+    --accent: #603F99;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font: inherit;
+    line-height: 1.45;
+    color: var(--accent);
+    container-type: inline-size;
+}
+
+.yk-cards *,
+.yk-cards *::before,
+.yk-cards *::after {
+    box-sizing: border-box;
+}
+
+.yk-cards h2 {
+    margin: 0 0 16px;
+    font: inherit;
+    font-size: 1.2em;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.yk-cards .yk-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.yk-cards a {
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px;
+    background: #F4F0F9;
+    border-radius: 10px;
+    min-height: 116px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+    transition: background-color .15s, color .15s;
+}
+
+.yk-cards a:last-child {
+    grid-column: 2 / span 2;
+}
+
+.yk-cards a:hover {
+    background: #E9E0F5;
+}
+
+.yk-cards a:active {
+    background: #DCD0ED;
+}
+
+.yk-cards a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -3px;
+}
+
+.yk-cards svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    align-self: flex-end;
+}
+
+/* Адаптация под ширину контейнера */
+@container (max-width: 440px) {
+    .yk-cards .yk-links {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .yk-cards a,
+    .yk-cards a:last-child {
+        grid-column: 1;
+        min-height: 0;
+        flex-direction: row;
+        align-items: center;
+        padding: 14px;
+    }
+
+    .yk-cards svg {
+        align-self: center;
+    }
+}
+
+/* Поддержка старых браузеров */
+@supports not (container-type: inline-size) {
+    @media (max-width: 440px) {
+        .yk-cards .yk-links {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .yk-cards a,
+        .yk-cards a:last-child {
+            grid-column: 1;
+            min-height: 0;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .yk-cards a {
+        transition: none;
+    }
+}
+</style>
+
+<nav class="yk-cards" aria-label="Истории коллег">
+
+    <h2>Выберите историю, которую хотите прочитать первой</h2>
+
+    <div class="yk-links">
+
+        <a href="https://bo.e.law.ru/1220428#gl1" target="_top">
+            <span>Как вышли на связь с неуловимым налоговым инспектором</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m-6-6 6 6-6 6"/>
+            </svg>
+        </a>
+
+        <a href="https://bo.e.law.ru/1220428#gl2" target="_top">
+            <span>Зачем юристы намеренно ссорились в зале суда</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m-6-6 6 6-6 6"/>
+            </svg>
+        </a>
+
+        <a href="https://bo.e.law.ru/1220428#gl3" target="_top">
+            <span>Чем мотивировали собственников прийти на общее собрание</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m-6-6 6 6-6 6"/>
+            </svg>
+        </a>
+
+        <a href="https://bo.e.law.ru/1220428#gl5" target="_top">
+            <span>Благодаря какой тактике переговоров сэкономили компании 12 млн руб.</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m-6-6 6 6-6 6"/>
+            </svg>
+        </a>
+
+        <a href="https://bo.e.law.ru/1220428#gl6" target="_top">
+            <span>Зачем юрист притворилась переписчиком населения</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m-6-6 6 6-6 6"/>
+            </svg>
+        </a>
+
+    </div>
+
+</nav>
